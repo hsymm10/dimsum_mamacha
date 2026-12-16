@@ -1,0 +1,113 @@
+:root {
+  --bg-page: #f2e5d0;
+  --bg-surface: #fffdf9;
+  --text-primary: #161210;
+  --text-secondary: #5c4b3f;
+  --text-muted: #8a7768;
+  --accent: #c93a22;
+  --accent-hover: #ae2f1a;
+  --accent-maroon: #8e2420;
+  --accent-soft: #fdebe4;
+  --border-subtle: rgba(22, 18, 16, 0.1);
+  --shadow-plate: 0 22px 44px -12px rgba(92, 62, 34, 0.22), 0 8px 18px -6px rgba(92, 62, 34, 0.12);
+  --shadow-pill: 0 12px 30px -4px rgba(92, 62, 34, 0.14);
+  --shadow-btn: 0 10px 24px -4px rgba(201, 58, 34, 0.36);
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  /* Subtle editorial paper texture */
+  background-image:
+    radial-gradient(rgba(0, 0, 0, 0.018) 1px, transparent 0),
+    radial-gradient(rgba(0, 0, 0, 0.012) 1px, transparent 0);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Smooth reveal animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(2deg);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
