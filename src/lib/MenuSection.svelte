@@ -577,8 +577,10 @@
     }
 
     :global(.menu-anise) {
-      width: 36px;
-      opacity: 0.65;
+      width: 32px;
+      top: 12px;
+      right: 3%;
+      opacity: 0.55;
     }
 
     :global(.menu-garlic),

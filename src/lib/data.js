@@ -17,7 +17,7 @@ export const MENU_ITEMS = [
     id: 'dimsum-ori-3',
     category: 'ori',
     name: 'Dimsum Ori (3 pcs)',
-    price: 10000,
+    price: 12000,
     tag: 'Favorit Hemat',
     image: '/images/dimsumhd/Dimsum Ori 3pcs-10rb.webp',
     description:
