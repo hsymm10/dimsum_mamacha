@@ -130,8 +130,15 @@
   }
 
   @media (max-width: 480px) {
+    .site-footer {
+      padding: 48px 0 28px;
+    }
+
     .footer-grid {
       grid-template-columns: 1fr;
+      gap: 28px;
+      text-align: center;
+      margin-bottom: 36px;
     }
   }
 </style>

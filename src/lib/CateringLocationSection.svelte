@@ -46,7 +46,7 @@
         <input
           type="text"
           bind:value={waInput}
-          placeholder="No. WhatsApp atau perkiraan porsi (cth: 50 porsi)"
+          placeholder="No. WhatsApp atau jumlah porsi (cth: 50 pcs)"
           aria-label="Nomor WhatsApp atau jumlah porsi"
           required
         />
@@ -74,16 +74,32 @@
         <p class="loc-address">
           Jakarta Timur &bull; Buka Setiap Hari 10.00 – 22.00 WIB
         </p>
-        <p class="loc-contact">
-          WhatsApp:
-          <a href="https://wa.me/{WHATSAPP_NUMBER}" target="_blank" rel="noopener noreferrer">
-            +62 812-9536-3434
+        <div class="loc-contacts">
+          <a
+            href="https://wa.me/{WHATSAPP_NUMBER}"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-chip"
+          >
+            WhatsApp: +62 812-9536-3434
           </a>
-          &bull; IG:
-          <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">{INSTAGRAM_HANDLE}</a>
-          &bull; TikTok:
-          <a href={TIKTOK_URL} target="_blank" rel="noopener noreferrer">{TIKTOK_HANDLE}</a>
-        </p>
+          <a
+            href={INSTAGRAM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-chip"
+          >
+            IG: {INSTAGRAM_HANDLE}
+          </a>
+          <a
+            href={TIKTOK_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-chip"
+          >
+            TikTok: {TIKTOK_HANDLE}
+          </a>
+        </div>
       </div>
 
       <a
@@ -231,17 +247,29 @@
     color: var(--text-secondary);
   }
 
-  .loc-contact {
-    margin-top: 6px;
-    font-size: 0.85rem;
-    font-weight: 600;
-    color: var(--text-primary);
+  .loc-contacts {
+    margin-top: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
   }
 
-  .loc-contact a {
+  .contact-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: var(--bg-page);
+    border: 1px solid var(--border-subtle);
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--accent-maroon);
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .contact-chip:hover {
+    background: var(--accent-soft);
     color: var(--accent);
-    text-decoration: underline;
-    text-underline-offset: 3px;
   }
 
   .maps-btn {
@@ -292,20 +320,31 @@
 
   @media (max-width: 680px) {
     .catering-section {
-      padding: 64px 0 72px;
+      padding: 56px 0 64px;
+    }
+
+    .cat-inner {
+      gap: 32px;
     }
 
     .pill-form {
-      padding: 6px 6px 6px 16px;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 10px;
+      padding: 10px;
+      border-radius: 22px;
     }
 
     .pill-form input {
-      font-size: 0.84rem;
+      padding: 10px 12px;
+      font-size: 0.88rem;
+      text-align: center;
     }
 
     .pill-form button {
-      padding: 11px 16px;
-      font-size: 0.82rem;
+      width: 100%;
+      padding: 12px 18px;
+      font-size: 0.88rem;
     }
 
     .location-card {
@@ -313,9 +352,14 @@
       text-align: center;
       padding: 24px 20px;
       border-radius: 22px;
+      gap: 18px;
     }
 
     .loc-badge {
+      justify-content: center;
+    }
+
+    .loc-contacts {
       justify-content: center;
     }
 
@@ -324,11 +368,14 @@
     }
 
     :global(.cat-chili),
-    :global(.cat-anise),
-    :global(.cat-leaf),
-    :global(.cat-garlic) {
-      width: 36px;
+    :global(.cat-leaf) {
+      width: 34px;
       opacity: 0.55;
+    }
+
+    :global(.cat-anise),
+    :global(.cat-garlic) {
+      display: none;
     }
   }
 </style>

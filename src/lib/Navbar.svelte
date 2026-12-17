@@ -151,4 +151,24 @@
       display: none;
     }
   }
+
+  @media (max-width: 480px) {
+    .nav-inner {
+      height: 66px;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+    }
+
+    .brand-name {
+      font-size: 1.08rem;
+    }
+
+    .cart-btn {
+      padding: 8px 14px;
+      font-size: 0.82rem;
+    }
+  }
 </style>
