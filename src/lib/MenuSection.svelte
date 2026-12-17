@@ -219,9 +219,12 @@
     </div>
 
     <div class="addons-bar" use:reveal={{ y: 20, duration: 700 }}>
-      <span>Ekstra Topping:</span>
-      <span class="addon-pill">+ Keju 2k</span>
-      <span class="addon-pill">+ Chili Oil 2k</span>
+      <span class="addons-label">Ekstra Topping:</span>
+      <div class="addons-pills">
+        <span class="addon-pill">+ Keju 2k</span>
+        <span class="addon-pill">+ Chili Oil 2k</span>
+        <span class="addon-pill">+ Saus Mentai 3k</span>
+      </div>
     </div>
   </div>
 </section>
@@ -372,26 +375,46 @@
   }
 
   .addons-bar {
-    margin-top: 32px;
+    position: relative;
+    z-index: 3;
+    margin: 36px auto 0;
+    width: fit-content;
+    max-width: 100%;
+    padding: 10px 18px;
+    border-radius: 999px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-pill);
     display: flex;
     align-items: center;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 10px;
-    font-size: 0.85rem;
-    font-weight: 600;
+    gap: 10px 14px;
+  }
+
+  .addons-label {
+    font-size: 0.84rem;
+    font-weight: 700;
     color: var(--text-secondary);
+  }
+
+  .addons-pills {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
   }
 
   .addon-pill {
     padding: 6px 14px;
     border-radius: 999px;
-    background: var(--bg-surface);
+    background: var(--accent-soft);
     color: var(--accent-maroon);
     font-weight: 700;
-    font-size: 0.82rem;
-    box-shadow: 0 4px 12px rgba(92, 62, 34, 0.1);
-    border: 1px solid var(--border-subtle);
+    font-size: 0.8rem;
+    border: 1px solid rgba(142, 36, 32, 0.14);
+    white-space: nowrap;
   }
 
   .plate-body {
@@ -543,11 +566,24 @@
       width: 216px;
     }
 
+    .addons-bar {
+      width: 100%;
+      max-width: 360px;
+      flex-direction: column;
+      gap: 10px;
+      padding: 14px 16px;
+      border-radius: 20px;
+      margin-top: 28px;
+    }
+
+    :global(.menu-anise) {
+      width: 36px;
+      opacity: 0.65;
+    }
+
     :global(.menu-garlic),
-    :global(.menu-anise),
     :global(.menu-chili) {
-      width: 40px;
-      opacity: 0.7;
+      display: none;
     }
   }
 </style>
