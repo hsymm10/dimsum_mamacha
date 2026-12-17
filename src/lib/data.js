@@ -4,6 +4,7 @@ export const INSTAGRAM_HANDLE = '@dimsum_mamacha';
 export const INSTAGRAM_URL = 'https://www.instagram.com/dimsum_mamacha/';
 export const TIKTOK_HANDLE = '@Dimsumamacha_jakartatimur';
 export const TIKTOK_URL = 'https://www.tiktok.com/@Dimsumamacha_jakartatimur';
+export const MAPS_URL = 'https://share.google/WlUea6sA6Gh8vsqza';
 
 export const CATEGORIES = [
   { id: 'ori', label: 'Dimsum Ori & Frozen' },

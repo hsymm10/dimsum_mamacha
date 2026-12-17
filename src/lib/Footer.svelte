@@ -6,7 +6,8 @@
     INSTAGRAM_HANDLE,
     INSTAGRAM_URL,
     TIKTOK_HANDLE,
-    TIKTOK_URL
+    TIKTOK_URL,
+    MAPS_URL
   } from './data.js';
 </script>
 
@@ -29,7 +30,11 @@
         <li><a href="#top">Tentang Dimsum Mamacha</a></li>
         <li><a href="#catering">Paket Hampers &amp; Cake</a></li>
         <li><a href="#testimoni">Ulasan Pelanggan</a></li>
-        <li><a href="#lokasi">Lokasi Outlet</a></li>
+        <li>
+          <a href={MAPS_URL} target="_blank" rel="noopener noreferrer">
+            Lokasi Outlet (Google Maps)
+          </a>
+        </li>
       </ul>
     </div>
 

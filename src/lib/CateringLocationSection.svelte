@@ -5,7 +5,8 @@
     INSTAGRAM_HANDLE,
     INSTAGRAM_URL,
     TIKTOK_HANDLE,
-    TIKTOK_URL
+    TIKTOK_URL,
+    MAPS_URL
   } from './data.js';
   import { reveal } from './scroll.js';
 
@@ -71,7 +72,7 @@
         </span>
         <h3>Kunjungi Outlet Dimsum Mamacha</h3>
         <p class="loc-address">
-          Jl. Melati Kuliner No. 28 &bull; Buka Setiap Hari 10.00 – 22.00 WIB
+          Jakarta Timur &bull; Buka Setiap Hari 10.00 – 22.00 WIB
         </p>
         <p class="loc-contact">
           WhatsApp:
@@ -87,7 +88,7 @@
 
       <a
         class="maps-btn"
-        href="https://maps.google.com/?q=Jl.+Melati+Kuliner+No.+28"
+        href={MAPS_URL}
         target="_blank"
         rel="noopener noreferrer"
       >
